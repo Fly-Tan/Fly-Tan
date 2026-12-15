@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <img src="./contributions-fe31c95c.svg" width="100%" alt="Fly Tan contribution heatmap">
+  <img src="./contributions-2e33858f.svg" width="100%" alt="Fly Tan contribution heatmap">
 </p>
 
 
